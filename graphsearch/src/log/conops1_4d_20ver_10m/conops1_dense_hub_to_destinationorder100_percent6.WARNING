@@ -1,0 +1,21 @@
+Log file created at: 2024/07/18 23:04:29
+Running on machine: lishuaiserver
+Running duration (h:mm:ss): 0:00:00
+Log line format: [IWEF]yyyymmdd hh:mm:ss.uuuuuu threadid file:line] msg
+W20240718 23:04:29.205413 139768203715776 multiagent.cpp:54] fail to generate all routes, only generate 11 routes
+W20240718 23:04:29.205786 139768203715776 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240718 23:04:29.220988 139768203715776 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240718 23:04:29.237281 139768203715776 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240718 23:04:29.253842 139768203715776 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240718 23:04:29.263402 139768203715776 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240718 23:04:29.342827 139768203715776 multiagent.cpp:122] failed to generate new route
+W20240718 23:04:29.342874 139768203715776 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240718 23:04:29.404825 139768203715776 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240718 23:04:29.413873 139768203715776 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240718 23:04:29.443461 139768203715776 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240718 23:04:29.451373 139768203715776 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240718 23:04:29.536218 139768203715776 multiagent.cpp:122] failed to generate new route
+W20240718 23:04:29.537017 139768203715776 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240718 23:04:29.620646 139768203715776 multiagent.cpp:122] failed to generate new route
+W20240718 23:04:29.620979 139768203715776 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240718 23:04:29.703337 139768203715776 multiagent.cpp:122] failed to generate new route

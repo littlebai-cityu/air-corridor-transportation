@@ -1,0 +1,7 @@
+Log file created at: 2024/07/10 22:50:54
+Running on machine: lishuaiserver
+Running duration (h:mm:ss): 0:00:00
+Log line format: [IWEF]yyyymmdd hh:mm:ss.uuuuuu threadid file:line] msg
+I20240710 22:50:54.665638 140327676667072 multiagent.cpp:28] Start ConOps1
+I20240710 22:50:54.665843 140327676667072 multiagent.cpp:29] Start route generation
+I20240710 22:50:54.688181 140327676667072 conops1.cpp:154] All threads starts!

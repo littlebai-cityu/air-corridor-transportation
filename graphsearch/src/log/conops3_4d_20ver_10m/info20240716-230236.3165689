@@ -1,0 +1,100 @@
+Log file created at: 2024/07/16 23:02:36
+Running on machine: lishuaiserver
+Running duration (h:mm:ss): 0:00:00
+Log line format: [IWEF]yyyymmdd hh:mm:ss.uuuuuu threadid file:line] msg
+I20240716 23:02:36.294830 140001114244288 multiagent.cpp:281] Start ConOps3
+I20240716 23:02:36.295030 140001114244288 multiagent.cpp:282] Start route generation
+I20240716 23:02:36.295069 140001114244288 astar_conops3.cpp:27] 83462400,453600,2400,400,184,189,6,400
+I20240716 23:02:56.177032 140001114244288 astar_conops3.cpp:64] Finish init cells
+I20240716 23:02:56.211079 140001114244288 conops3.cpp:317] from 39,47,0,0 to 146,167,0,0at time step 2
+I20240716 23:02:56.211153 140001114244288 conops3.cpp:326] number of current trajectories 0
+I20240716 23:03:03.625894 140001114244288 conops3.cpp:328] update cells finished
+I20240716 23:03:13.503025 140001114244288 astar_conops3.cpp:373] succeeded, expanded:4907984
+I20240716 23:03:13.503256 140001114244288 conops3.cpp:331] route waypoint size:228, traversal cost 454, turning cost 0, climbing cost 0, space cost 0, total cost 454
+I20240716 23:03:13.504637 140001114244288 conops3.cpp:317] from 151,167,0,0 to 42,52,0,0at time step 49
+I20240716 23:03:13.504664 140001114244288 conops3.cpp:326] number of current trajectories 1
+I20240716 23:03:18.945414 140001114244288 conops3.cpp:328] update cells finished
+I20240716 23:03:30.558867 140001114244288 astar_conops3.cpp:373] succeeded, expanded:4578674
+I20240716 23:03:30.559206 140001114244288 conops3.cpp:331] route waypoint size:225, traversal cost 448, turning cost 0, climbing cost 0, space cost 0, total cost 448
+I20240716 23:03:30.560702 140001114244288 conops3.cpp:317] from 40,56,0,0 to 148,171,0,0at time step 308
+I20240716 23:03:30.560740 140001114244288 conops3.cpp:326] number of current trajectories 0
+I20240716 23:03:37.358500 140001114244288 conops3.cpp:328] update cells finished
+I20240716 23:03:45.300098 140001114244288 astar_conops3.cpp:373] succeeded, expanded:4607055
+I20240716 23:03:45.300428 140001114244288 conops3.cpp:331] route waypoint size:224, traversal cost 446, turning cost 0, climbing cost 0, space cost 0, total cost 446
+I20240716 23:03:45.301986 140001114244288 conops3.cpp:317] from 153,169,0,0 to 42,53,0,0at time step 326
+I20240716 23:03:45.302018 140001114244288 conops3.cpp:326] number of current trajectories 1
+I20240716 23:03:52.513283 140001114244288 conops3.cpp:328] update cells finished
+I20240716 23:04:00.372008 140001114244288 astar_conops3.cpp:373] succeeded, expanded:4713549
+I20240716 23:04:00.372342 140001114244288 conops3.cpp:331] route waypoint size:228, traversal cost 454, turning cost 0, climbing cost 0, space cost 0, total cost 454
+I20240716 23:04:00.373942 140001114244288 conops3.cpp:317] from 42,53,0,0 to 146,175,0,0at time step 460
+I20240716 23:04:00.373972 140001114244288 conops3.cpp:326] number of current trajectories 2
+I20240716 23:04:07.628185 140001114244288 conops3.cpp:328] update cells finished
+I20240716 23:04:15.474049 140001114244288 astar_conops3.cpp:373] succeeded, expanded:4747976
+I20240716 23:04:15.474375 140001114244288 conops3.cpp:331] route waypoint size:227, traversal cost 452, turning cost 0, climbing cost 0, space cost 0, total cost 452
+I20240716 23:04:15.475845 140001114244288 conops3.cpp:317] from 151,167,0,0 to 42,52,0,0at time step 656
+I20240716 23:04:15.475881 140001114244288 conops3.cpp:326] number of current trajectories 1
+I20240716 23:04:19.737925 140001114244288 conops3.cpp:328] update cells finished
+I20240716 23:04:27.627808 140001114244288 astar_conops3.cpp:373] succeeded, expanded:4578709
+I20240716 23:04:27.628063 140001114244288 conops3.cpp:331] route waypoint size:225, traversal cost 448, turning cost 0, climbing cost 0, space cost 0, total cost 448
+I20240716 23:04:27.629621 140001114244288 conops3.cpp:317] from 42,47,0,0 to 156,173,0,0at time step 840
+I20240716 23:04:27.629658 140001114244288 conops3.cpp:326] number of current trajectories 1
+I20240716 23:04:31.682703 140001114244288 conops3.cpp:328] update cells finished
+I20240716 23:04:41.071812 140001114244288 astar_conops3.cpp:373] succeeded, expanded:5794419
+I20240716 23:04:41.072138 140001114244288 conops3.cpp:331] route waypoint size:241, traversal cost 480, turning cost 0, climbing cost 0, space cost 0, total cost 480
+I20240716 23:04:41.073524 140001114244288 conops3.cpp:317] from 39,47,0,0 to 146,167,0,0at time step 897
+I20240716 23:04:41.073559 140001114244288 conops3.cpp:326] number of current trajectories 1
+I20240716 23:04:44.303164 140001114244288 conops3.cpp:328] update cells finished
+I20240716 23:04:52.317108 140001114244288 astar_conops3.cpp:373] succeeded, expanded:4907984
+I20240716 23:04:52.317344 140001114244288 conops3.cpp:331] route waypoint size:228, traversal cost 454, turning cost 0, climbing cost 0, space cost 0, total cost 454
+I20240716 23:04:52.318765 140001114244288 conops3.cpp:317] from 151,167,0,0 to 42,52,0,0at time step 1429
+I20240716 23:04:52.318811 140001114244288 conops3.cpp:326] number of current trajectories 0
+I20240716 23:04:55.518501 140001114244288 conops3.cpp:328] update cells finished
+I20240716 23:05:02.987455 140001114244288 astar_conops3.cpp:373] succeeded, expanded:4578719
+I20240716 23:05:02.987675 140001114244288 conops3.cpp:331] route waypoint size:225, traversal cost 448, turning cost 0, climbing cost 0, space cost 0, total cost 448
+I20240716 23:05:02.989051 140001114244288 conops3.cpp:317] from 43,53,0,0 to 150,166,0,0at time step 1552
+I20240716 23:05:02.989080 140001114244288 conops3.cpp:326] number of current trajectories 1
+I20240716 23:05:06.078754 140001114244288 conops3.cpp:328] update cells finished
+I20240716 23:05:13.422925 140001114244288 astar_conops3.cpp:373] succeeded, expanded:4388465
+I20240716 23:05:13.423152 140001114244288 conops3.cpp:331] route waypoint size:221, traversal cost 440, turning cost 0, climbing cost 0, space cost 0, total cost 440
+I20240716 23:05:13.424454 140001114244288 conops3.cpp:317] from 153,169,0,0 to 42,53,0,0at time step 1653
+I20240716 23:05:13.424481 140001114244288 conops3.cpp:326] number of current trajectories 2
+I20240716 23:05:16.576216 140001114244288 conops3.cpp:328] update cells finished
+I20240716 23:05:24.211312 140001114244288 astar_conops3.cpp:373] succeeded, expanded:4713560
+I20240716 23:05:24.211550 140001114244288 conops3.cpp:331] route waypoint size:228, traversal cost 454, turning cost 0, climbing cost 0, space cost 0, total cost 454
+I20240716 23:05:24.212925 140001114244288 conops3.cpp:317] from 42,47,0,0 to 156,173,0,0at time step 1720
+I20240716 23:05:24.212957 140001114244288 conops3.cpp:326] number of current trajectories 2
+I20240716 23:05:27.388227 140001114244288 conops3.cpp:328] update cells finished
+I20240716 23:05:36.517937 140001114244288 astar_conops3.cpp:373] succeeded, expanded:5794374
+I20240716 23:05:36.518268 140001114244288 conops3.cpp:331] route waypoint size:241, traversal cost 480, turning cost 0, climbing cost 0, space cost 0, total cost 480
+I20240716 23:05:36.519690 140001114244288 conops3.cpp:317] from 38,52,0,0 to 158,175,0,0at time step 1735
+I20240716 23:05:36.519718 140001114244288 conops3.cpp:326] number of current trajectories 3
+I20240716 23:05:39.554830 140001114244288 conops3.cpp:328] update cells finished
+I20240716 23:05:49.162670 140001114244288 astar_conops3.cpp:373] succeeded, expanded:6064039
+I20240716 23:05:49.162887 140001114244288 conops3.cpp:331] route waypoint size:244, traversal cost 486, turning cost 0, climbing cost 0, space cost 0, total cost 486
+I20240716 23:05:49.164266 140001114244288 conops3.cpp:317] from 42,55,0,0 to 154,173,0,0at time step 1928
+I20240716 23:05:49.164302 140001114244288 conops3.cpp:326] number of current trajectories 2
+I20240716 23:05:52.407724 140001114244288 conops3.cpp:328] update cells finished
+I20240716 23:06:00.608845 140001114244288 astar_conops3.cpp:373] succeeded, expanded:5048846
+I20240716 23:06:00.609081 140001114244288 conops3.cpp:331] route waypoint size:231, traversal cost 460, turning cost 0, climbing cost 0, space cost 0, total cost 460
+I20240716 23:06:00.610483 140001114244288 conops3.cpp:317] from 42,55,0,0 to 154,173,0,0at time step 2185
+I20240716 23:06:00.610525 140001114244288 conops3.cpp:326] number of current trajectories 0
+I20240716 23:06:03.740822 140001114244288 conops3.cpp:328] update cells finished
+I20240716 23:06:11.887288 140001114244288 astar_conops3.cpp:373] succeeded, expanded:5048846
+I20240716 23:06:11.887545 140001114244288 conops3.cpp:331] route waypoint size:231, traversal cost 460, turning cost 0, climbing cost 0, space cost 0, total cost 460
+I20240716 23:06:11.891434 140001114244288 conops3.cpp:317] from 42,46,0,0 to 148,175,0,0at time step 2310
+I20240716 23:06:11.891474 140001114244288 conops3.cpp:326] number of current trajectories 1
+I20240716 23:06:14.974556 140001114244288 conops3.cpp:328] update cells finished
+I20240716 23:06:23.611150 140001114244288 astar_conops3.cpp:373] succeeded, expanded:5371796
+I20240716 23:06:23.611355 140001114244288 conops3.cpp:331] route waypoint size:236, traversal cost 470, turning cost 0, climbing cost 0, space cost 0, total cost 470
+I20240716 23:06:23.612649 140001114244288 conops3.cpp:317] from 148,177,0,0 to 42,56,0,0at time step 2340
+I20240716 23:06:23.612676 140001114244288 conops3.cpp:326] number of current trajectories 2
+I20240716 23:06:26.871330 140001114244288 conops3.cpp:328] update cells finished
+I20240716 23:06:34.345876 140001114244288 astar_conops3.cpp:373] succeeded, expanded:4603850
+I20240716 23:06:34.346181 140001114244288 conops3.cpp:331] route waypoint size:228, traversal cost 454, turning cost 0, climbing cost 0, space cost 0, total cost 454
+I20240716 23:06:34.347524 140001114244288 conops3.cpp:317] from 154,173,0,0 to 38,48,0,0at time step 2359
+I20240716 23:06:34.347553 140001114244288 conops3.cpp:326] number of current trajectories 3
+I20240716 23:06:37.119160 140001114244288 conops3.cpp:328] update cells finished
+I20240716 23:06:46.037446 140001114244288 astar_conops3.cpp:373] succeeded, expanded:5575297
+I20240716 23:06:46.037682 140001114244288 conops3.cpp:331] route waypoint size:242, traversal cost 482, turning cost 0, climbing cost 0, space cost 0, total cost 482
+I20240716 23:06:46.099189 140001114244288 conops3.cpp:317] from 148,177,0,0 to 42,56,0,0at time step 2465
+I20240716 23:06:46.099274 140001114244288 conops3.cpp:326] number of current trajectories 3

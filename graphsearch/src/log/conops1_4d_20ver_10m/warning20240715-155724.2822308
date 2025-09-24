@@ -1,0 +1,121 @@
+Log file created at: 2024/07/15 15:57:24
+Running on machine: lishuaiserver
+Running duration (h:mm:ss): 0:00:01
+Log line format: [IWEF]yyyymmdd hh:mm:ss.uuuuuu threadid file:line] msg
+W20240715 15:57:24.058872 140663063848128 multiagent.cpp:54] fail to generate all routes, only generate 12 routes
+W20240715 15:57:24.059197 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.081039 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.081077 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.102671 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.102718 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.123914 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.127035 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.148511 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.208036 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.232840 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.232877 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.256325 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.256361 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.279236 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.279270 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.301579 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.301669 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.323782 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.323816 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.345866 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.345896 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.367422 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.367492 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.389027 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.389064 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.410559 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.410681 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.432129 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.432170 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.462096 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.462322 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.507336 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.507376 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.528796 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.528830 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.550374 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.550422 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.571561 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.571703 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.592760 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.592793 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.614150 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.614188 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.635449 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.635550 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.656747 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.656902 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.678126 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.678223 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.699327 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.699361 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.720553 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.720587 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.741542 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.741829 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.763135 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.763171 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.784131 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.784168 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.805064 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.805098 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.825931 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.825964 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.846626 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.846659 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.867152 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.867188 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.888016 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.888060 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.909160 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.909220 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.930236 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.930294 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.951292 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.951391 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.972211 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.972425 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:24.993097 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:24.993132 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:25.014065 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:25.014104 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:25.035170 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:25.035206 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:25.055952 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:25.056185 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:25.077114 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:25.077148 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:25.098090 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:25.098125 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:25.119108 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:25.119312 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:25.140051 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:25.140159 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:25.160854 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:25.160981 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:25.181539 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:25.181908 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:25.203171 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:25.203207 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:25.224205 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:25.224484 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:25.245528 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:25.245781 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:25.266581 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:25.266678 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:25.287550 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:25.287586 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:25.315156 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:25.315210 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:25.360917 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:25.361076 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:25.382142 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:25.382409 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:25.403357 140663063848128 multiagent.cpp:122] failed to generate new route
+W20240715 15:57:25.403393 140663063848128 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240715 15:57:25.424099 140663063848128 multiagent.cpp:122] failed to generate new route

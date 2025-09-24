@@ -1,0 +1,16 @@
+Log file created at: 2024/08/27 16:15:51
+Running on machine: lishuaiserver
+Running duration (h:mm:ss): 0:00:00
+Log line format: [IWEF]yyyymmdd hh:mm:ss.uuuuuu threadid file:line] msg
+I20240827 16:15:51.218770 139967657272512 multiagent.cpp:356] Start ConOps3
+I20240827 16:15:51.218961 139967657272512 multiagent.cpp:357] Start route generation
+I20240827 16:15:51.218989 139967657272512 astar_conops3.cpp:27] 83462400,453600,2400,400,184,189,6,400
+I20240827 16:16:02.521732 139967657272512 astar_conops3.cpp:64] Finish init cells
+I20240827 16:16:02.995876 139967657272512 conops3.cpp:317] from 43,53,0,0 to 150,166,0,0at time step 2
+I20240827 16:16:02.995956 139967657272512 conops3.cpp:326] number of current trajectories 0
+I20240827 16:16:05.847622 139967657272512 conops3.cpp:328] update cells finished
+I20240827 16:16:13.443213 139967657272512 astar_conops3.cpp:373] succeeded, expanded:4787225
+I20240827 16:16:13.443448 139967657272512 conops3.cpp:331] route waypoint size:221, traversal cost 440, turning cost 0, climbing cost 0, space cost 0, total cost 440
+I20240827 16:16:13.444854 139967657272512 conops3.cpp:317] from 39,49,0,0 to 151,173,0,0at time step 6
+I20240827 16:16:13.444884 139967657272512 conops3.cpp:326] number of current trajectories 1
+I20240827 16:16:17.072529 139967657272512 conops3.cpp:328] update cells finished

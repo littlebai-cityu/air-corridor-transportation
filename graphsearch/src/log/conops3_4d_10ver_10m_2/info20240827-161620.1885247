@@ -1,0 +1,11 @@
+Log file created at: 2024/08/27 16:16:20
+Running on machine: lishuaiserver
+Running duration (h:mm:ss): 0:00:00
+Log line format: [IWEF]yyyymmdd hh:mm:ss.uuuuuu threadid file:line] msg
+I20240827 16:16:20.787144 140505237300416 multiagent.cpp:356] Start ConOps3
+I20240827 16:16:20.787329 140505237300416 multiagent.cpp:357] Start route generation
+I20240827 16:16:20.787342 140505237300416 astar_conops3.cpp:27] 83462400,453600,2400,400,184,189,6,400
+I20240827 16:16:30.530136 140505237300416 astar_conops3.cpp:64] Finish init cells
+I20240827 16:16:31.760596 140505237300416 conops3.cpp:317] from 154,173,0,0 to 38,48,0,0at time step 2
+I20240827 16:16:31.760687 140505237300416 conops3.cpp:326] number of current trajectories 0
+I20240827 16:16:34.671169 140505237300416 conops3.cpp:328] update cells finished

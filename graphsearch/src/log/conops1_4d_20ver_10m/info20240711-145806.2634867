@@ -1,0 +1,42 @@
+Log file created at: 2024/07/11 14:58:06
+Running on machine: lishuaiserver
+Running duration (h:mm:ss): 0:00:00
+Log line format: [IWEF]yyyymmdd hh:mm:ss.uuuuuu threadid file:line] msg
+I20240711 14:58:06.499110 140714705323200 multiagent.cpp:28] Start ConOps1
+I20240711 14:58:06.499319 140714705323200 multiagent.cpp:29] Start route generation
+I20240711 14:58:06.520612 140714705323200 astar_conops1.cpp:1158] succeeded, expanded:5852
+I20240711 14:58:06.520702 140714705323200 conops1.cpp:377] route waypoint size:84, traversal cost 83, turning cost 0, climbing cost 0, space cost 0, total cost 83
+I20240711 14:58:06.524106 140714705323200 astar_conops1.cpp:1158] succeeded, expanded:0
+I20240711 14:58:06.524157 140714705323200 conops1.cpp:377] route waypoint size:1, traversal cost 0, turning cost 0, climbing cost 0, space cost 0, total cost 0
+I20240711 14:58:06.588449 140714705323200 astar_conops1.cpp:1173] failed, expanded: 162950
+I20240711 14:58:06.588575 140714705323200 conops1.cpp:377] route waypoint size:168, traversal cost inf, turning cost 0, climbing cost 0, space cost 0, total cost inf
+I20240711 14:58:06.591826 140714705323200 astar_conops1.cpp:1158] succeeded, expanded:0
+I20240711 14:58:06.591864 140714705323200 conops1.cpp:377] route waypoint size:1, traversal cost 0, turning cost 0, climbing cost 0, space cost 0, total cost 0
+I20240711 14:58:06.651340 140714705323200 astar_conops1.cpp:1173] failed, expanded: 162950
+I20240711 14:58:06.651452 140714705323200 conops1.cpp:377] route waypoint size:173, traversal cost inf, turning cost 0, climbing cost 0, space cost 0, total cost inf
+I20240711 14:58:06.654390 140714705323200 astar_conops1.cpp:1158] succeeded, expanded:0
+I20240711 14:58:06.654427 140714705323200 conops1.cpp:377] route waypoint size:1, traversal cost 0, turning cost 0, climbing cost 0, space cost 0, total cost 0
+I20240711 14:58:06.717680 140714705323200 astar_conops1.cpp:1173] failed, expanded: 162950
+I20240711 14:58:06.717816 140714705323200 conops1.cpp:377] route waypoint size:2, traversal cost inf, turning cost 0, climbing cost 0, space cost 0, total cost inf
+I20240711 14:58:06.770400 140714705323200 astar_conops1.cpp:1173] failed, expanded: 162950
+I20240711 14:58:06.770489 140714705323200 conops1.cpp:377] route waypoint size:2, traversal cost inf, turning cost 0, climbing cost 0, space cost 0, total cost inf
+I20240711 14:58:06.826533 140714705323200 astar_conops1.cpp:1173] failed, expanded: 162950
+I20240711 14:58:06.826721 140714705323200 conops1.cpp:377] route waypoint size:214, traversal cost inf, turning cost 0, climbing cost 0, space cost 0, total cost inf
+I20240711 14:58:06.831554 140714705323200 astar_conops1.cpp:1158] succeeded, expanded:5347
+I20240711 14:58:06.831620 140714705323200 conops1.cpp:377] route waypoint size:72, traversal cost 71, turning cost 0, climbing cost 0, space cost 0, total cost 71
+I20240711 14:58:06.834865 140714705323200 astar_conops1.cpp:1158] succeeded, expanded:0
+I20240711 14:58:06.834909 140714705323200 conops1.cpp:377] route waypoint size:1, traversal cost 0, turning cost 0, climbing cost 0, space cost 0, total cost 0
+I20240711 14:58:06.837635 140714705323200 astar_conops1.cpp:1158] succeeded, expanded:0
+I20240711 14:58:06.837673 140714705323200 conops1.cpp:377] route waypoint size:1, traversal cost 0, turning cost 0, climbing cost 0, space cost 0, total cost 0
+I20240711 14:58:06.894356 140714705323200 astar_conops1.cpp:1173] failed, expanded: 162530
+I20240711 14:58:06.894487 140714705323200 conops1.cpp:377] route waypoint size:189, traversal cost inf, turning cost 0, climbing cost 0, space cost 0, total cost inf
+I20240711 14:58:06.897283 140714705323200 astar_conops1.cpp:1158] succeeded, expanded:0
+I20240711 14:58:06.897342 140714705323200 conops1.cpp:377] route waypoint size:1, traversal cost 0, turning cost 0, climbing cost 0, space cost 0, total cost 0
+I20240711 14:58:06.953185 140714705323200 astar_conops1.cpp:1173] failed, expanded: 162530
+I20240711 14:58:06.953315 140714705323200 conops1.cpp:377] route waypoint size:172, traversal cost inf, turning cost 0, climbing cost 0, space cost 0, total cost inf
+I20240711 14:58:06.956064 140714705323200 astar_conops1.cpp:1158] succeeded, expanded:0
+I20240711 14:58:06.956126 140714705323200 conops1.cpp:377] route waypoint size:1, traversal cost 0, turning cost 0, climbing cost 0, space cost 0, total cost 0
+I20240711 14:58:06.958837 140714705323200 astar_conops1.cpp:1158] succeeded, expanded:0
+I20240711 14:58:06.958873 140714705323200 conops1.cpp:377] route waypoint size:1, traversal cost 0, turning cost 0, climbing cost 0, space cost 0, total cost 0
+I20240711 14:58:06.961588 140714705323200 astar_conops1.cpp:1158] succeeded, expanded:0
+I20240711 14:58:06.961625 140714705323200 conops1.cpp:377] route waypoint size:1, traversal cost 0, turning cost 0, climbing cost 0, space cost 0, total cost 0

@@ -1,0 +1,15 @@
+Log file created at: 2024/07/11 14:31:50
+Running on machine: lishuaiserver
+Running duration (h:mm:ss): 0:00:01
+Log line format: [IWEF]yyyymmdd hh:mm:ss.uuuuuu threadid file:line] msg
+W20240711 14:31:50.000021 139827599496384 multiagent.cpp:54] fail to generate all routes, only generate 18 routes
+W20240711 14:31:50.045323 139827599496384 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240711 14:31:50.218590 139827599496384 multiagent.cpp:122] failed to generate new route
+W20240711 14:31:50.218705 139827599496384 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240711 14:31:50.386537 139827599496384 multiagent.cpp:122] failed to generate new route
+W20240711 14:31:50.386896 139827599496384 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240711 14:31:50.554387 139827599496384 multiagent.cpp:122] failed to generate new route
+W20240711 14:31:50.557270 139827599496384 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240711 14:31:50.725708 139827599496384 multiagent.cpp:122] failed to generate new route
+W20240711 14:31:50.726680 139827599496384 multiagent.cpp:87] cannot find route from the routes,generate the new route now
+W20240711 14:31:50.893655 139827599496384 multiagent.cpp:122] failed to generate new route

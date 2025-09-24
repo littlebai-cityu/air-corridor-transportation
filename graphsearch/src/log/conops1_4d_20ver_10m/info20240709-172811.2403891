@@ -1,0 +1,93 @@
+Log file created at: 2024/07/09 17:28:11
+Running on machine: lishuaiserver
+Running duration (h:mm:ss): 0:00:00
+Log line format: [IWEF]yyyymmdd hh:mm:ss.uuuuuu threadid file:line] msg
+I20240709 17:28:11.439463 140074066523328 multiagent.cpp:28] Start ConOps1
+I20240709 17:28:11.439654 140074066523328 multiagent.cpp:29] Start route generation
+I20240709 17:28:11.484781 140074066523328 conops1.cpp:154] All threads starts!
+I20240709 17:28:11.668812 140070690604800 astar_conops1.cpp:1035] succeeded, expanded:169414
+I20240709 17:28:11.780140 140070784083712 astar_conops1.cpp:1035] succeeded, expanded:178192
+I20240709 17:28:11.902371 140070775691008 astar_conops1.cpp:1035] succeeded, expanded:215349
+I20240709 17:28:11.986474 140070767298304 astar_conops1.cpp:1035] succeeded, expanded:178478
+I20240709 17:28:12.129874 140070758905600 astar_conops1.cpp:1035] succeeded, expanded:198256
+I20240709 17:28:12.201736 140070750512896 astar_conops1.cpp:1035] succeeded, expanded:196054
+I20240709 17:28:12.315800 140070742120192 astar_conops1.cpp:1035] succeeded, expanded:208663
+I20240709 17:28:12.399977 140070733727488 astar_conops1.cpp:1035] succeeded, expanded:177781
+I20240709 17:28:12.508484 140070725334784 astar_conops1.cpp:1035] succeeded, expanded:185579
+I20240709 17:28:12.612353 140070716942080 astar_conops1.cpp:1035] succeeded, expanded:190013
+I20240709 17:28:12.711615 140070708549376 astar_conops1.cpp:1035] succeeded, expanded:181295
+I20240709 17:28:12.809833 140070700156672 astar_conops1.cpp:1035] succeeded, expanded:172263
+I20240709 17:28:12.917127 140070682212096 astar_conops1.cpp:1035] succeeded, expanded:171889
+I20240709 17:28:13.028104 140070673819392 astar_conops1.cpp:1035] succeeded, expanded:191319
+I20240709 17:28:13.136568 140070665426688 astar_conops1.cpp:1035] succeeded, expanded:201704
+I20240709 17:28:13.236630 140070657033984 astar_conops1.cpp:1035] succeeded, expanded:196814
+I20240709 17:28:13.329469 140070648641280 astar_conops1.cpp:1035] succeeded, expanded:180969
+I20240709 17:28:13.429698 140070640248576 astar_conops1.cpp:1035] succeeded, expanded:175756
+I20240709 17:28:13.556643 140070560462592 astar_conops1.cpp:1035] succeeded, expanded:186677
+I20240709 17:28:13.656601 140070552069888 astar_conops1.cpp:1035] succeeded, expanded:182282
+I20240709 17:28:13.666801 140074066523328 conops1.cpp:157] All threads succeed!
+I20240709 17:28:13.667059 140074066523328 conops1.cpp:163] route waypoint size:219, traversal cost 218, turning cost 0, climbing cost 0, space cost 0, total cost 218
+I20240709 17:28:13.667273 140074066523328 conops1.cpp:163] route waypoint size:226, traversal cost 225, turning cost 0, climbing cost 0, space cost 0, total cost 225
+I20240709 17:28:13.667419 140074066523328 conops1.cpp:163] route waypoint size:244, traversal cost 243, turning cost 0, climbing cost 0, space cost 0, total cost 243
+I20240709 17:28:13.667548 140074066523328 conops1.cpp:163] route waypoint size:228, traversal cost 227, turning cost 0, climbing cost 0, space cost 0, total cost 227
+I20240709 17:28:13.667681 140074066523328 conops1.cpp:163] route waypoint size:236, traversal cost 235, turning cost 0, climbing cost 0, space cost 0, total cost 235
+I20240709 17:28:13.667807 140074066523328 conops1.cpp:163] route waypoint size:241, traversal cost 240, turning cost 0, climbing cost 0, space cost 0, total cost 240
+I20240709 17:28:13.667928 140074066523328 conops1.cpp:163] route waypoint size:241, traversal cost 240, turning cost 0, climbing cost 0, space cost 0, total cost 240
+I20240709 17:28:13.668050 140074066523328 conops1.cpp:163] route waypoint size:224, traversal cost 223, turning cost 0, climbing cost 0, space cost 0, total cost 223
+I20240709 17:28:13.668169 140074066523328 conops1.cpp:163] route waypoint size:228, traversal cost 227, turning cost 0, climbing cost 0, space cost 0, total cost 227
+I20240709 17:28:13.668288 140074066523328 conops1.cpp:163] route waypoint size:231, traversal cost 230, turning cost 0, climbing cost 0, space cost 0, total cost 230
+I20240709 17:28:13.668406 140074066523328 conops1.cpp:163] route waypoint size:230, traversal cost 229, turning cost 0, climbing cost 0, space cost 0, total cost 229
+I20240709 17:28:13.668547 140074066523328 conops1.cpp:163] route waypoint size:228, traversal cost 227, turning cost 0, climbing cost 0, space cost 0, total cost 227
+I20240709 17:28:13.668666 140074066523328 conops1.cpp:163] route waypoint size:221, traversal cost 220, turning cost 0, climbing cost 0, space cost 0, total cost 220
+I20240709 17:28:13.668800 140074066523328 conops1.cpp:163] route waypoint size:241, traversal cost 240, turning cost 0, climbing cost 0, space cost 0, total cost 240
+I20240709 17:28:13.668933 140074066523328 conops1.cpp:163] route waypoint size:237, traversal cost 236, turning cost 0, climbing cost 0, space cost 0, total cost 236
+I20240709 17:28:13.669062 140074066523328 conops1.cpp:163] route waypoint size:242, traversal cost 241, turning cost 0, climbing cost 0, space cost 0, total cost 241
+I20240709 17:28:13.669200 140074066523328 conops1.cpp:163] route waypoint size:228, traversal cost 227, turning cost 0, climbing cost 0, space cost 0, total cost 227
+I20240709 17:28:13.669329 140074066523328 conops1.cpp:163] route waypoint size:225, traversal cost 224, turning cost 0, climbing cost 0, space cost 0, total cost 224
+I20240709 17:28:13.669476 140074066523328 conops1.cpp:163] route waypoint size:233, traversal cost 232, turning cost 0, climbing cost 0, space cost 0, total cost 232
+I20240709 17:28:13.669605 140074066523328 conops1.cpp:163] route waypoint size:227, traversal cost 226, turning cost 0, climbing cost 0, space cost 0, total cost 226
+I20240709 17:28:13.669789 140074066523328 astar_conops1.cpp:1277] route waypoint size:219, traversal cost 218, turning cost 0, climbing cost 0, space cost 0, total cost 218
+I20240709 17:28:13.679866 140074066523328 astar_conops1.cpp:1277] route waypoint size:226, traversal cost 225, turning cost 0, climbing cost 0, space cost 0, total cost 225
+I20240709 17:28:13.685177 140074066523328 astar_conops1.cpp:1277] route waypoint size:244, traversal cost 243, turning cost 0, climbing cost 0, space cost 0, total cost 243
+I20240709 17:28:13.689100 140074066523328 astar_conops1.cpp:1277] route waypoint size:228, traversal cost 227, turning cost 0, climbing cost 0, space cost 0, total cost 227
+I20240709 17:28:13.692540 140074066523328 astar_conops1.cpp:1277] route waypoint size:236, traversal cost 235, turning cost 0, climbing cost 0, space cost 0, total cost 235
+I20240709 17:28:13.695508 140074066523328 astar_conops1.cpp:1277] route waypoint size:241, traversal cost 240, turning cost 0, climbing cost 0, space cost 0, total cost 240
+I20240709 17:28:13.698362 140074066523328 astar_conops1.cpp:1277] route waypoint size:241, traversal cost 240, turning cost 0, climbing cost 0, space cost 0, total cost 240
+I20240709 17:28:13.701203 140074066523328 astar_conops1.cpp:1277] route waypoint size:224, traversal cost 223, turning cost 0, climbing cost 0, space cost 0, total cost 223
+I20240709 17:28:13.703838 140074066523328 astar_conops1.cpp:1277] route waypoint size:228, traversal cost 227, turning cost 0, climbing cost 0, space cost 0, total cost 227
+I20240709 17:28:13.706584 140074066523328 astar_conops1.cpp:1277] route waypoint size:231, traversal cost 230, turning cost 0, climbing cost 0, space cost 0, total cost 230
+I20240709 17:28:13.709336 140074066523328 astar_conops1.cpp:1277] route waypoint size:230, traversal cost 229, turning cost 0, climbing cost 0, space cost 0, total cost 229
+I20240709 17:28:13.712082 140074066523328 astar_conops1.cpp:1277] route waypoint size:228, traversal cost 227, turning cost 0, climbing cost 0, space cost 0, total cost 227
+I20240709 17:28:13.714770 140074066523328 astar_conops1.cpp:1277] route waypoint size:221, traversal cost 220, turning cost 0, climbing cost 0, space cost 0, total cost 220
+I20240709 17:28:13.717431 140074066523328 astar_conops1.cpp:1277] route waypoint size:241, traversal cost 240, turning cost 0, climbing cost 0, space cost 0, total cost 240
+I20240709 17:28:13.720234 140074066523328 astar_conops1.cpp:1277] route waypoint size:237, traversal cost 236, turning cost 0, climbing cost 0, space cost 0, total cost 236
+I20240709 17:28:13.723050 140074066523328 astar_conops1.cpp:1277] route waypoint size:242, traversal cost 241, turning cost 0, climbing cost 0, space cost 0, total cost 241
+I20240709 17:28:13.725878 140074066523328 astar_conops1.cpp:1277] route waypoint size:228, traversal cost 227, turning cost 0, climbing cost 0, space cost 0, total cost 227
+I20240709 17:28:13.728688 140074066523328 astar_conops1.cpp:1277] route waypoint size:225, traversal cost 224, turning cost 0, climbing cost 0, space cost 0, total cost 224
+I20240709 17:28:13.731384 140074066523328 astar_conops1.cpp:1277] route waypoint size:233, traversal cost 232, turning cost 0, climbing cost 0, space cost 0, total cost 232
+I20240709 17:28:13.734235 140074066523328 astar_conops1.cpp:1277] route waypoint size:227, traversal cost 226, turning cost 0, climbing cost 0, space cost 0, total cost 226
+I20240709 17:28:14.013278 140074066523328 conops1.cpp:169] conflict size: 10786
+I20240709 17:28:14.016201 140074066523328 utils_conops1.cpp:186] conflicts: 0 {1 2 3 4 6 7 8 9 11 12 14 15 17 19  } 1 {0 2 3 5 6 7 8 9 10 11 12 13 14 15 16 17 18  } 2 {0 1 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18  } 3 {0 1 2 5 6 7 8 9 10 11 12 13 14 15 16 17 18  } 4 {0 2 6 7 8 9 11 12 14 19  } 5 {1 2 3 6 9 10 11 12 13 15 16 17 18  } 6 {0 1 2 3 4 5 7 8 9 10 11 12 13 14 15 16 17 18  } 7 {0 1 2 3 4 6 8 9 11 12 14 15 17 19  } 8 {0 1 2 3 4 6 7 9 11 12 14 15 17 19  } 9 {0 1 2 3 4 5 6 7 8 10 11 12 13 14 15 17 18 19  } 10 {1 2 3 5 6 9 11 12 13 15 16 17 18  } 11 {0 1 2 3 4 5 6 7 8 9 10 12 13 14 15 16 17 18 19  } 12 {0 1 2 3 4 5 6 7 8 9 10 11 13 14 15 16 17 18  } 13 {1 2 3 5 6 9 10 11 12 15 16 17 18  } 14 {0 1 2 3 4 6 7 8 9 11 12 15 17 19  } 15 {0 1 2 3 5 6 7 8 9 10 11 12 13 14 16 17 18  } 16 {1 2 3 5 6 10 11 12 13 15 17 18  } 17 {0 1 2 3 5 6 7 8 9 10 11 12 13 14 15 16 18  } 18 {1 2 3 5 6 9 10 11 12 13 15 16 17  } 19 {0 4 7 8 9 11 14  } 
+I20240709 17:28:14.016226 140074066523328 conops1.cpp:173] time = 2.53148s
+I20240709 17:28:14.016249 140074066523328 conops1.cpp:212] All threads starts!
+I20240709 17:28:14.139857 140070552069888 astar_conops1.cpp:1204] failed, expanded: 14193
+I20240709 17:28:14.240438 140070560462592 astar_conops1.cpp:1204] failed, expanded: 14656
+I20240709 17:28:14.341331 140070640248576 astar_conops1.cpp:1204] failed, expanded: 15714
+I20240709 17:28:14.446409 140070648641280 astar_conops1.cpp:1204] failed, expanded: 14678
+I20240709 17:28:14.549084 140070690604800 astar_conops1.cpp:1204] failed, expanded: 15368
+I20240709 17:28:14.649396 140070682212096 astar_conops1.cpp:1204] failed, expanded: 15462
+I20240709 17:28:14.753531 140070673819392 astar_conops1.cpp:1204] failed, expanded: 15583
+I20240709 17:28:14.857597 140070665426688 astar_conops1.cpp:1204] failed, expanded: 14516
+I20240709 17:28:14.957257 140070657033984 astar_conops1.cpp:1204] failed, expanded: 14722
+I20240709 17:28:15.062750 140070543677184 astar_conops1.cpp:1204] failed, expanded: 15038
+I20240709 17:28:15.166864 140070535284480 astar_conops1.cpp:1204] failed, expanded: 14823
+I20240709 17:28:15.270551 140070526891776 astar_conops1.cpp:1204] failed, expanded: 14845
+I20240709 17:28:15.372311 140070518499072 astar_conops1.cpp:1204] failed, expanded: 14255
+I20240709 17:28:15.470494 140070510106368 astar_conops1.cpp:1204] failed, expanded: 15550
+I20240709 17:28:15.597228 140070501713664 astar_conops1.cpp:1204] failed, expanded: 15342
+I20240709 17:28:15.687948 140070493320960 astar_conops1.cpp:1204] failed, expanded: 15513
+I20240709 17:28:15.786523 140070484928256 astar_conops1.cpp:1204] failed, expanded: 14793
+I20240709 17:28:15.893366 140070476535552 astar_conops1.cpp:1204] failed, expanded: 14494
+I20240709 17:28:15.997351 140070468142848 astar_conops1.cpp:1204] failed, expanded: 15112
+I20240709 17:28:16.098129 140070459750144 astar_conops1.cpp:1204] failed, expanded: 14815
+I20240709 17:28:16.109804 140074066523328 conops1.cpp:218] All threads joined!

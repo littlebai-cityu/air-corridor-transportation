@@ -1,0 +1,8 @@
+Log file created at: 2025/03/04 15:02:11
+Running on machine: lishuaiserver
+Running duration (h:mm:ss): 0:00:00
+Log line format: [IWEF]yyyymmdd hh:mm:ss.uuuuuu threadid file:line] msg
+I20250304 15:02:11.274929 140703329813696 multiagent.cpp:402] Start ConOps3
+I20250304 15:02:11.275162 140703329813696 multiagent.cpp:403] Start route generation
+I20250304 15:02:11.275178 140703329813696 astar_conops3.cpp:27] 83462400,453600,2400,400,184,189,6,400
+I20250304 15:02:20.498362 140703329813696 astar_conops3.cpp:64] Finish init cells

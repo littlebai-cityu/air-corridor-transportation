@@ -1,0 +1,232 @@
+Log file created at: 2025/03/05 17:19:26
+Running on machine: lishuaiserver
+Running duration (h:mm:ss): 0:00:00
+Log line format: [IWEF]yyyymmdd hh:mm:ss.uuuuuu threadid file:line] msg
+I20250305 17:19:26.049505 140205213492416 multiagent.cpp:29] Start ConOps1
+I20250305 17:19:26.049684 140205213492416 multiagent.cpp:30] Start route generation
+I20250305 17:19:26.166030 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:50397
+I20250305 17:19:26.166187 140205213492416 conops1.cpp:377] route waypoint size:153, traversal cost 152, turning cost 0, climbing cost 0, space cost 0, total cost 152
+I20250305 17:19:26.190190 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:15662
+I20250305 17:19:26.190344 140205213492416 conops1.cpp:377] route waypoint size:95, traversal cost 94, turning cost 0, climbing cost 0, space cost 0, total cost 94
+I20250305 17:19:26.209339 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:5342
+I20250305 17:19:26.209469 140205213492416 conops1.cpp:377] route waypoint size:62, traversal cost 61, turning cost 0, climbing cost 0, space cost 0, total cost 61
+I20250305 17:19:26.230238 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:8777
+I20250305 17:19:26.230408 140205213492416 conops1.cpp:377] route waypoint size:74, traversal cost 73, turning cost 0, climbing cost 0, space cost 0, total cost 73
+I20250305 17:19:26.272636 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:43325
+I20250305 17:19:26.272811 140205213492416 conops1.cpp:377] route waypoint size:141, traversal cost 140, turning cost 0, climbing cost 0, space cost 0, total cost 140
+I20250305 17:19:26.295592 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:8611
+I20250305 17:19:26.295775 140205213492416 conops1.cpp:377] route waypoint size:69, traversal cost 68, turning cost 0, climbing cost 0, space cost 0, total cost 68
+I20250305 17:19:26.309542 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:3263
+I20250305 17:19:26.309653 140205213492416 conops1.cpp:377] route waypoint size:86, traversal cost 85, turning cost 0, climbing cost 0, space cost 0, total cost 85
+I20250305 17:19:26.321395 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:212
+I20250305 17:19:26.321468 140205213492416 conops1.cpp:377] route waypoint size:23, traversal cost 22, turning cost 0, climbing cost 0, space cost 0, total cost 22
+I20250305 17:19:26.371383 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:77780
+I20250305 17:19:26.371552 140205213492416 conops1.cpp:377] route waypoint size:176, traversal cost 175, turning cost 0, climbing cost 0, space cost 0, total cost 175
+I20250305 17:19:26.389685 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:12809
+I20250305 17:19:26.389828 140205213492416 conops1.cpp:377] route waypoint size:90, traversal cost 89, turning cost 0, climbing cost 0, space cost 0, total cost 89
+I20250305 17:19:26.401907 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:736
+I20250305 17:19:26.401998 140205213492416 conops1.cpp:377] route waypoint size:25, traversal cost 24, turning cost 0, climbing cost 0, space cost 0, total cost 24
+I20250305 17:19:26.417530 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:9630
+I20250305 17:19:26.417638 140205213492416 conops1.cpp:377] route waypoint size:105, traversal cost 104, turning cost 0, climbing cost 0, space cost 0, total cost 104
+I20250305 17:19:26.606235 140205213492416 astar_conops1.cpp:1174] failed, expanded: 348727
+I20250305 17:19:26.606469 140205213492416 conops1.cpp:377] route waypoint size:272, traversal cost inf, turning cost 0, climbing cost 0, space cost 0, total cost inf
+I20250305 17:19:26.640515 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:42038
+I20250305 17:19:26.640689 140205213492416 conops1.cpp:377] route waypoint size:149, traversal cost 148, turning cost 0, climbing cost 0, space cost 0, total cost 148
+I20250305 17:19:26.656315 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:6919
+I20250305 17:19:26.656442 140205213492416 conops1.cpp:377] route waypoint size:79, traversal cost 78, turning cost 0, climbing cost 0, space cost 0, total cost 78
+I20250305 17:19:26.690004 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:45587
+I20250305 17:19:26.690147 140205213492416 conops1.cpp:377] route waypoint size:156, traversal cost 155, turning cost 0, climbing cost 0, space cost 0, total cost 155
+I20250305 17:19:26.718837 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:37342
+I20250305 17:19:26.718991 140205213492416 conops1.cpp:377] route waypoint size:133, traversal cost 132, turning cost 0, climbing cost 0, space cost 0, total cost 132
+I20250305 17:19:26.732050 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:4233
+I20250305 17:19:26.732154 140205213492416 conops1.cpp:377] route waypoint size:79, traversal cost 78, turning cost 0, climbing cost 0, space cost 0, total cost 78
+I20250305 17:19:26.782012 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:82474
+I20250305 17:19:26.782144 140205213492416 conops1.cpp:377] route waypoint size:190, traversal cost 189, turning cost 0, climbing cost 0, space cost 0, total cost 189
+I20250305 17:19:26.796033 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:4871
+I20250305 17:19:26.796156 140205213492416 conops1.cpp:377] route waypoint size:77, traversal cost 76, turning cost 0, climbing cost 0, space cost 0, total cost 76
+I20250305 17:19:26.796579 140205213492416 conops1.cpp:41] total cost for the sequence is inf; each are 152 94 61 73 140 68 85 22 175 89 24 104 inf 148 78 155 132 78 189 76 
+I20250305 17:19:26.796593 140205213492416 conops1.cpp:111] route generation time = 0.678202
+I20250305 17:19:26.796608 140205213492416 multiagent.cpp:46] route generation finished
+I20250305 17:19:26.796617 140205213492416 multiagent.cpp:49] conops 1 route generation use time = 0.747134
+I20250305 17:19:26.796625 140205213492416 multiagent.cpp:52] generating route map
+W20250305 17:19:26.796880 140205213492416 multiagent.cpp:55] fail to generate all routes, only generate 19 routes
+I20250305 17:19:26.797177 140205213492416 multiagent.cpp:68] route map generation finished.
+I20250305 17:19:26.797189 140205213492416 multiagent.cpp:70] Start trajectory generation
+I20250305 17:19:26.797197 140205213492416 multiagent.cpp:73] start_time32400
+W20250305 17:19:26.797255 140205213492416 multiagent.cpp:98] cannot find route from the routes,generate the new route now
+I20250305 17:19:26.813307 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:13494
+I20250305 17:19:26.813910 140205213492416 multiagent.cpp:127] new route generated
+I20250305 17:19:26.814052 140205213492416 multiagent.cpp:73] start_time32580
+I20250305 17:19:26.814131 140205213492416 multiagent.cpp:73] start_time32580
+W20250305 17:19:26.814158 140205213492416 multiagent.cpp:98] cannot find route from the routes,generate the new route now
+I20250305 17:19:26.824610 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:96
+I20250305 17:19:26.824707 140205213492416 multiagent.cpp:127] new route generated
+I20250305 17:19:26.824752 140205213492416 multiagent.cpp:73] start_time32700
+I20250305 17:19:26.824809 140205213492416 multiagent.cpp:73] start_time32760
+W20250305 17:19:26.824829 140205213492416 multiagent.cpp:98] cannot find route from the routes,generate the new route now
+I20250305 17:19:26.836576 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:4179
+I20250305 17:19:26.836793 140205213492416 multiagent.cpp:127] new route generated
+I20250305 17:19:26.836836 140205213492416 multiagent.cpp:73] start_time32760
+I20250305 17:19:26.836905 140205213492416 multiagent.cpp:73] start_time32880
+I20250305 17:19:26.836936 140205213492416 multiagent.cpp:73] start_time32940
+W20250305 17:19:26.836955 140205213492416 multiagent.cpp:98] cannot find route from the routes,generate the new route now
+I20250305 17:19:26.857164 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:22923
+I20250305 17:19:26.857984 140205213492416 multiagent.cpp:127] new route generated
+I20250305 17:19:26.858176 140205213492416 multiagent.cpp:73] start_time32940
+I20250305 17:19:26.858252 140205213492416 multiagent.cpp:73] start_time33060
+W20250305 17:19:26.858291 140205213492416 multiagent.cpp:98] cannot find route from the routes,generate the new route now
+I20250305 17:19:26.877497 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:24118
+I20250305 17:19:26.878252 140205213492416 multiagent.cpp:127] new route generated
+I20250305 17:19:26.878421 140205213492416 multiagent.cpp:73] start_time33060
+W20250305 17:19:26.878470 140205213492416 multiagent.cpp:98] cannot find route from the routes,generate the new route now
+I20250305 17:19:26.928042 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:87801
+I20250305 17:19:26.928982 140205213492416 multiagent.cpp:127] new route generated
+I20250305 17:19:26.929174 140205213492416 multiagent.cpp:73] start_time33180
+W20250305 17:19:26.929238 140205213492416 multiagent.cpp:98] cannot find route from the routes,generate the new route now
+I20250305 17:19:26.942250 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:5529
+I20250305 17:19:26.942519 140205213492416 multiagent.cpp:127] new route generated
+I20250305 17:19:26.942581 140205213492416 multiagent.cpp:73] start_time33240
+I20250305 17:19:26.942648 140205213492416 multiagent.cpp:73] start_time33360
+W20250305 17:19:26.942673 140205213492416 multiagent.cpp:98] cannot find route from the routes,generate the new route now
+I20250305 17:19:26.971586 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:43802
+I20250305 17:19:26.972149 140205213492416 multiagent.cpp:127] new route generated
+I20250305 17:19:26.972307 140205213492416 multiagent.cpp:73] start_time33420
+W20250305 17:19:26.972364 140205213492416 multiagent.cpp:98] cannot find route from the routes,generate the new route now
+I20250305 17:19:27.073671 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:185305
+I20250305 17:19:27.074923 140205213492416 multiagent.cpp:127] new route generated
+I20250305 17:19:27.075168 140205213492416 multiagent.cpp:73] start_time33420
+I20250305 17:19:27.075319 140205213492416 multiagent.cpp:73] start_time33480
+I20250305 17:19:27.075382 140205213492416 multiagent.cpp:73] start_time33600
+I20250305 17:19:27.075419 140205213492416 multiagent.cpp:73] start_time33660
+W20250305 17:19:27.075439 140205213492416 multiagent.cpp:98] cannot find route from the routes,generate the new route now
+I20250305 17:19:27.101278 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:27379
+I20250305 17:19:27.102044 140205213492416 multiagent.cpp:127] new route generated
+I20250305 17:19:27.102209 140205213492416 multiagent.cpp:73] start_time33780
+I20250305 17:19:27.102341 140205213492416 multiagent.cpp:73] start_time33780
+I20250305 17:19:27.102414 140205213492416 multiagent.cpp:73] start_time33900
+I20250305 17:19:27.102457 140205213492416 multiagent.cpp:73] start_time34020
+I20250305 17:19:27.102485 140205213492416 multiagent.cpp:73] start_time34020
+I20250305 17:19:27.102523 140205213492416 multiagent.cpp:73] start_time34020
+I20250305 17:19:27.102563 140205213492416 multiagent.cpp:73] start_time34140
+I20250305 17:19:27.102611 140205213492416 multiagent.cpp:73] start_time34140
+W20250305 17:19:27.102632 140205213492416 multiagent.cpp:98] cannot find route from the routes,generate the new route now
+I20250305 17:19:27.136906 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:46370
+I20250305 17:19:27.137904 140205213492416 multiagent.cpp:127] new route generated
+I20250305 17:19:27.138085 140205213492416 multiagent.cpp:73] start_time34140
+I20250305 17:19:27.138170 140205213492416 multiagent.cpp:73] start_time34260
+I20250305 17:19:27.138231 140205213492416 multiagent.cpp:73] start_time34680
+I20250305 17:19:27.138283 140205213492416 multiagent.cpp:73] start_time34800
+I20250305 17:19:27.138371 140205213492416 multiagent.cpp:73] start_time34920
+I20250305 17:19:27.138431 140205213492416 multiagent.cpp:73] start_time34980
+I20250305 17:19:27.138480 140205213492416 multiagent.cpp:73] start_time34980
+I20250305 17:19:27.138539 140205213492416 multiagent.cpp:73] start_time35100
+I20250305 17:19:27.138607 140205213492416 multiagent.cpp:73] start_time35100
+I20250305 17:19:27.138689 140205213492416 multiagent.cpp:73] start_time35160
+W20250305 17:19:27.138711 140205213492416 multiagent.cpp:98] cannot find route from the routes,generate the new route now
+I20250305 17:19:27.167043 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:36126
+I20250305 17:19:27.167639 140205213492416 multiagent.cpp:127] new route generated
+I20250305 17:19:27.167769 140205213492416 multiagent.cpp:73] start_time35160
+W20250305 17:19:27.167816 140205213492416 multiagent.cpp:98] cannot find route from the routes,generate the new route now
+I20250305 17:19:27.346840 140205213492416 astar_conops1.cpp:1174] failed, expanded: 337073
+W20250305 17:19:27.347055 140205213492416 multiagent.cpp:134] failed to generate new route
+I20250305 17:19:27.347087 140205213492416 multiagent.cpp:73] start_time35280
+W20250305 17:19:27.347167 140205213492416 multiagent.cpp:98] cannot find route from the routes,generate the new route now
+I20250305 17:19:27.366704 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:16558
+I20250305 17:19:27.367183 140205213492416 multiagent.cpp:127] new route generated
+I20250305 17:19:27.367312 140205213492416 multiagent.cpp:73] start_time35280
+W20250305 17:19:27.367382 140205213492416 multiagent.cpp:98] cannot find route from the routes,generate the new route now
+I20250305 17:19:27.401047 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:43537
+I20250305 17:19:27.401850 140205213492416 multiagent.cpp:127] new route generated
+I20250305 17:19:27.402017 140205213492416 multiagent.cpp:73] start_time35340
+I20250305 17:19:27.402102 140205213492416 multiagent.cpp:73] start_time35580
+W20250305 17:19:27.402133 140205213492416 multiagent.cpp:98] cannot find route from the routes,generate the new route now
+I20250305 17:19:27.460204 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:96336
+I20250305 17:19:27.461187 140205213492416 multiagent.cpp:127] new route generated
+I20250305 17:19:27.461417 140205213492416 multiagent.cpp:73] start_time35580
+W20250305 17:19:27.461500 140205213492416 multiagent.cpp:98] cannot find route from the routes,generate the new route now
+I20250305 17:19:27.562589 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:177440
+I20250305 17:19:27.563853 140205213492416 multiagent.cpp:127] new route generated
+I20250305 17:19:27.564101 140205213492416 multiagent.cpp:73] start_time35640
+I20250305 17:19:27.564255 140205213492416 multiagent.cpp:73] start_time35760
+I20250305 17:19:27.564305 140205213492416 multiagent.cpp:73] start_time35880
+I20250305 17:19:27.564371 140205213492416 multiagent.cpp:73] start_time36240
+I20250305 17:19:27.564434 140205213492416 multiagent.cpp:73] start_time36240
+I20250305 17:19:27.564481 140205213492416 multiagent.cpp:73] start_time36360
+I20250305 17:19:27.564518 140205213492416 multiagent.cpp:73] start_time36480
+I20250305 17:19:27.564545 140205213492416 multiagent.cpp:73] start_time36600
+I20250305 17:19:27.564621 140205213492416 multiagent.cpp:73] start_time36840
+I20250305 17:19:27.564684 140205213492416 multiagent.cpp:73] start_time36840
+I20250305 17:19:27.564745 140205213492416 multiagent.cpp:73] start_time37020
+W20250305 17:19:27.564764 140205213492416 multiagent.cpp:98] cannot find route from the routes,generate the new route now
+I20250305 17:19:27.749496 140205213492416 astar_conops1.cpp:1174] failed, expanded: 333478
+W20250305 17:19:27.749697 140205213492416 multiagent.cpp:134] failed to generate new route
+I20250305 17:19:27.749728 140205213492416 multiagent.cpp:73] start_time37080
+W20250305 17:19:27.749808 140205213492416 multiagent.cpp:98] cannot find route from the routes,generate the new route now
+I20250305 17:19:27.935562 140205213492416 astar_conops1.cpp:1174] failed, expanded: 333478
+W20250305 17:19:27.935784 140205213492416 multiagent.cpp:134] failed to generate new route
+I20250305 17:19:27.935818 140205213492416 multiagent.cpp:73] start_time37080
+I20250305 17:19:27.935914 140205213492416 multiagent.cpp:73] start_time37080
+I20250305 17:19:27.935976 140205213492416 multiagent.cpp:73] start_time37260
+W20250305 17:19:27.936010 140205213492416 multiagent.cpp:98] cannot find route from the routes,generate the new route now
+I20250305 17:19:28.008557 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:118852
+I20250305 17:19:28.009675 140205213492416 multiagent.cpp:127] new route generated
+I20250305 17:19:28.009909 140205213492416 multiagent.cpp:73] start_time37320
+I20250305 17:19:28.010040 140205213492416 multiagent.cpp:73] start_time37440
+I20250305 17:19:28.010119 140205213492416 multiagent.cpp:73] start_time37680
+I20250305 17:19:28.010162 140205213492416 multiagent.cpp:73] start_time37740
+I20250305 17:19:28.010229 140205213492416 multiagent.cpp:73] start_time37740
+I20250305 17:19:28.010294 140205213492416 multiagent.cpp:73] start_time37800
+I20250305 17:19:28.010334 140205213492416 multiagent.cpp:73] start_time37860
+I20250305 17:19:28.010399 140205213492416 multiagent.cpp:73] start_time37860
+I20250305 17:19:28.010440 140205213492416 multiagent.cpp:73] start_time37980
+W20250305 17:19:28.010459 140205213492416 multiagent.cpp:98] cannot find route from the routes,generate the new route now
+I20250305 17:19:28.192601 140205213492416 astar_conops1.cpp:1174] failed, expanded: 332100
+W20250305 17:19:28.192824 140205213492416 multiagent.cpp:134] failed to generate new route
+I20250305 17:19:28.192857 140205213492416 multiagent.cpp:73] start_time38100
+I20250305 17:19:28.192990 140205213492416 multiagent.cpp:73] start_time38340
+I20250305 17:19:28.193038 140205213492416 multiagent.cpp:73] start_time38520
+I20250305 17:19:28.193140 140205213492416 multiagent.cpp:73] start_time38760
+I20250305 17:19:28.193218 140205213492416 multiagent.cpp:73] start_time38760
+I20250305 17:19:28.193290 140205213492416 multiagent.cpp:73] start_time38760
+I20250305 17:19:28.193337 140205213492416 multiagent.cpp:73] start_time38940
+I20250305 17:19:28.193443 140205213492416 multiagent.cpp:73] start_time38940
+W20250305 17:19:28.193478 140205213492416 multiagent.cpp:98] cannot find route from the routes,generate the new route now
+I20250305 17:19:28.224965 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:40669
+I20250305 17:19:28.230026 140205213492416 multiagent.cpp:127] new route generated
+I20250305 17:19:28.230244 140205213492416 multiagent.cpp:73] start_time38940
+I20250305 17:19:28.230936 140205213492416 multiagent.cpp:73] start_time39240
+I20250305 17:19:28.231000 140205213492416 multiagent.cpp:73] start_time39300
+I20250305 17:19:28.231056 140205213492416 multiagent.cpp:73] start_time39300
+I20250305 17:19:28.231138 140205213492416 multiagent.cpp:73] start_time39300
+I20250305 17:19:28.231196 140205213492416 multiagent.cpp:73] start_time39360
+I20250305 17:19:28.231248 140205213492416 multiagent.cpp:73] start_time39420
+I20250305 17:19:28.231318 140205213492416 multiagent.cpp:73] start_time39600
+I20250305 17:19:28.232156 140205213492416 multiagent.cpp:73] start_time39660
+I20250305 17:19:28.232246 140205213492416 multiagent.cpp:73] start_time39720
+W20250305 17:19:28.232271 140205213492416 multiagent.cpp:98] cannot find route from the routes,generate the new route now
+I20250305 17:19:28.302560 140205213492416 astar_conops1.cpp:1159] succeeded, expanded:78116
+I20250305 17:19:28.303581 140205213492416 multiagent.cpp:127] new route generated
+I20250305 17:19:28.303788 140205213492416 multiagent.cpp:73] start_time39840
+I20250305 17:19:28.303928 140205213492416 multiagent.cpp:73] start_time39840
+I20250305 17:19:28.303989 140205213492416 multiagent.cpp:73] start_time40140
+I20250305 17:19:28.304048 140205213492416 multiagent.cpp:73] start_time40140
+I20250305 17:19:28.304096 140205213492416 multiagent.cpp:73] start_time40380
+I20250305 17:19:28.304145 140205213492416 multiagent.cpp:73] start_time40440
+I20250305 17:19:28.304175 140205213492416 multiagent.cpp:73] start_time40560
+I20250305 17:19:28.304237 140205213492416 multiagent.cpp:73] start_time40680
+I20250305 17:19:28.304311 140205213492416 multiagent.cpp:73] start_time40800
+I20250305 17:19:28.304370 140205213492416 multiagent.cpp:73] start_time40920
+I20250305 17:19:28.304423 140205213492416 multiagent.cpp:73] start_time40920
+W20250305 17:19:28.304456 140205213492416 multiagent.cpp:98] cannot find route from the routes,generate the new route now
+I20250305 17:19:28.481566 140205213492416 astar_conops1.cpp:1174] failed, expanded: 330722
+W20250305 17:19:28.481768 140205213492416 multiagent.cpp:134] failed to generate new route
+I20250305 17:19:28.481802 140205213492416 multiagent.cpp:73] start_time41040
+I20250305 17:19:28.481928 140205213492416 multiagent.cpp:73] start_time41100
+W20250305 17:19:28.481965 140205213492416 multiagent.cpp:98] cannot find route from the routes,generate the new route now
+I20250305 17:19:28.669519 140205213492416 astar_conops1.cpp:1174] failed, expanded: 330722
+W20250305 17:19:28.669746 140205213492416 multiagent.cpp:134] failed to generate new route
+I20250305 17:19:28.669777 140205213492416 multiagent.cpp:73] start_time41100
+I20250305 17:19:28.669899 140205213492416 multiagent.cpp:73] start_time41280
+I20250305 17:19:28.670018 140205213492416 multiagent.cpp:140] trajectory generation finished
+I20250305 17:19:28.670029 140205213492416 multiagent.cpp:143] conops 1 trajectory generation use time = 1.87341
+I20250305 17:19:28.670047 140205213492416 multiagent.cpp:145] conops 1 use time = 2.62055

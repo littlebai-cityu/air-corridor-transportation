@@ -1,0 +1,26 @@
+Log file created at: 2024/07/10 22:33:13
+Running on machine: lishuaiserver
+Running duration (h:mm:ss): 0:00:00
+Log line format: [IWEF]yyyymmdd hh:mm:ss.uuuuuu threadid file:line] msg
+I20240710 22:33:13.022178 139855581316288 multiagent.cpp:28] Start ConOps1
+I20240710 22:33:13.022395 139855581316288 multiagent.cpp:29] Start route generation
+I20240710 22:33:13.045190 139855581316288 conops1.cpp:154] All threads starts!
+I20240710 22:33:13.054002 139852405503744 astar_conops1.cpp:1159] succeeded, expanded:17
+I20240710 22:33:13.054002 139852413896448 astar_conops1.cpp:1159] succeeded, expanded:208
+I20240710 22:33:13.054035 139852439074560 astar_conops1.cpp:1159] succeeded, expanded:174
+I20240710 22:33:13.054145 139852422289152 astar_conops1.cpp:1174] failed, expanded: 89
+I20240710 22:33:13.054235 139852422289152 astar_conops1.cpp:1349] Failed to find route between cell (40, 56, 0) and (148, 171, 0)
+I20240710 22:33:13.054233 139852430681856 astar_conops1.cpp:1159] succeeded, expanded:28
+I20240710 22:33:13.054296 139852430681856 astar_conops1.cpp:1349] Failed to find route between cell (40, 56, 0) and (148, 171, 0)
+I20240710 22:33:13.054283 139852397111040 astar_conops1.cpp:1159] succeeded, expanded:63
+I20240710 22:33:13.054300 139852388718336 astar_conops1.cpp:1159] succeeded, expanded:53
+I20240710 22:33:13.054280 139852380325632 astar_conops1.cpp:1159] succeeded, expanded:25
+I20240710 22:33:13.054348 139852397111040 astar_conops1.cpp:1349] Failed to find route between cell (40, 56, 0) and (148, 171, 0)
+I20240710 22:33:13.054380 139852388718336 astar_conops1.cpp:1349] Failed to find route between cell (40, 56, 0) and (148, 171, 0)
+I20240710 22:33:13.054810 139852439074560 astar_conops1.cpp:1349] Failed to find route between cell (148, 177, 0) and (42, 56, 0)
+I20240710 22:33:13.055270 139852371932928 astar_conops1.cpp:1174] failed, expanded: 0
+I20240710 22:33:13.055281 139852338362112 astar_conops1.cpp:1174] failed, expanded: 0
+I20240710 22:33:13.055288 139851961714432 astar_conops1.cpp:1174] failed, expanded: 0
+I20240710 22:33:13.055318 139852371932928 astar_conops1.cpp:1349] Failed to find route between cell (149, 167, 0) and (43, 46, 0)
+I20240710 22:33:13.055354 139851970107136 astar_conops1.cpp:1174] failed, expanded: 22
+I20240710 22:33:13.055357 139852338362112 astar_conops1.cpp:1349] Failed to find route between cell (149, 167, 0) and (43, 46, 0)
